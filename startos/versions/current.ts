@@ -1,7 +1,7 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '3.1.0.5799:3',
+  version: '3.1.0.5799:4',
   releaseNotes: {
     en_US:
       'Updates the Prowlarr image’s underlying system packages. Prowlarr itself is unchanged at 3.1.0.5799.',

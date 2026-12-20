@@ -13,7 +13,7 @@ export const manifest = setupManifest({
   volumes: ['main', 'public'],
   images: {
     prowlarr: {
-      source: { dockerTag: 'lscr.io/linuxserver/prowlarr:3.1.0.5799-ls172' },
+      source: { dockerTag: 'lscr.io/linuxserver/prowlarr:3.1.0.5799-ls173' },
       arch: ['x86_64', 'aarch64'],
     },
   },
